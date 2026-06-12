@@ -1,0 +1,22 @@
+[
+    {
+        "question": "What is the capital of France?",
+        "options": ["Paris", "London", "Berlin", "Madrid"],
+        "correct": "Paris"
+    },
+    {
+        "question": "What is the largest planet in our solar system?",
+        "options": ["Jupiter", "Saturn", "Earth", "Mars"],
+        "correct": "Jupiter"
+    },
+    {
+        "question": "What is the chemical symbol for water?",
+        "options": ["H2O", "CO2", "NaCl", "O2"],
+        "correct": "H2O"
+    },
+    {
+        "question": "What is the capital of Germany?",
+        "options": ["Berlin", "Munich", "Hamburg", "Frankfurt"],
+        "correct": "Berlin"
+    }
+]

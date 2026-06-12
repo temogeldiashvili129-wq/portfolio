@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    background-image: url("pattern-background-desktop.svg");
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    background-position: top center;
+    background-color: #e1e9ff;
+    display: flex;
+    align-items: center;   
+    justify-content: center;
+    height: 100vh;
+}
+
+.container {
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+    background-color: white;
+
+}
+
+.hero-image {
+    width: 100%;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+h1 {
+    font-size: 28px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-family: 'Red Hat Display', sans-serif;
+    color: #1f2f56;
+}
+
+p {
+    width: 354px;
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 0 30px;
+    font-family: 'Red Hat Display', sans-serif;
+    color: #7b8ca1;
+}
+
+.inner-container {
+    width: 354px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    align-items: center;
+    padding: 24px;
+    background-color: #F7F9FF;
+    width: 354px;
+    border-radius: 11px;
+
+}
+
+.annual-plan {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Red Hat Display', sans-serif;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.plan-details {
+    font-size: 14px;
+    color: #7b8ca1;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.Change {
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: underline;
+    font-family: 'Red Hat Display', sans-serif;
+    color: #382AE1;
+    transition: 0.2s;
+
+}
+
+.Change:hover {
+    cursor: pointer;
+    color: #766CF1;
+    text-decoration: none;
+}
+
+.cancel {
+    font-weight: 700;
+    font-size: 14px;
+    font-family: 'Red Hat Display', sans-serif;
+    color: #717FA6;
+    margin: 24px 0 30px 0;
+    transition: 0.2s;
+}
+
+.cancel:hover {
+    cursor: pointer;
+    color: #1F2E55;
+}
+
+button {
+    width: 354px;
+    height: 50px;
+    border: none;
+    border-radius: 11px;
+    background-color: #382AE1;
+    color: white;
+    font-size: 16px;
+    font-family: 'Red Hat Display', sans-serif;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: #766CF1;
+}

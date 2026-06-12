@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,300&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 65.5%;
+  font-family: kumbh-sans, sans-serif;
+  padding-inline: 2.4rem;
+}
+
+body {
+  background-image: linear-gradient(to bottom, #b068e9, #6463e7 147%);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-block: 20rem;
+}
+
+.container {
+  padding: 2.4rem;
+  background-color: #ffffff;
+  border-radius: 2.3rem;
+  box-shadow: 0 5rem 5rem -2rem rgba(53, 18, 122, 0.5);
+  padding-bottom: 3rem;
+  width: 100%;
+  position: relative;
+  padding-top: 132px;
+  max-width: 50rem;
+}
+
+h1 {
+  font-size: 3.2rem;
+  font-weight: bold;
+  text-align: center;
+  color: #1e1f36;
+  margin-bottom: 4rem;
+}
+
+.question {
+  border-bottom: 1px solid #e8e8e8;
+  margin-bottom: 1.5rem;
+}
+
+.question button {
+  font-size: 1.3rem;
+  color: #4b4c5f;
+  border: unset;
+  background-color: #ffffff;
+  width: 100%;
+  height: 3.6rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+.question button:hover {
+  color: #f47b56;
+}
+.question button img {
+  transition: transform 0.3s;
+}
+
+.question-content {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: #787887;
+  background-color: #ffffff;
+  display: none;
+  padding-bottom: 1.6rem;
+}
+
+.question.opened button {
+  font-weight: bold;
+}
+.question.opened img {
+  transform: rotate(180deg);
+}
+.question.opened .question-content {
+  display: block;
+}
+
+.img-container {
+  position: absolute;
+  width: 24rem;
+  left: 50%;
+  top: -11rem;
+  transform: translateX(-50%);
+}
+
+.main-img {
+  width: 100%;
+}
+
+.pattern-img {
+  transform: translateY(-6rem);
+}
+
+@media (min-width: 1000px) {
+  .container {
+    display: flex;
+    padding: 0;
+    max-width: 92rem;
+    min-height: 56rem;
+    overflow: hidden;
+  }
+  .img-container {
+    position: relative;
+    transform: unset;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    top: unset;
+    left: unset;
+    transform: translateX(-8rem);
+  }
+  h1 {
+    text-align: left;
+  }
+  .content {
+    padding-right: 9.5rem;
+    padding-top: 4rem;
+    min-width: 35rem;
+  }
+  .main-img {
+    z-index: 2;
+  }
+  .pattern-img {
+    position: absolute;
+    top: -22rem;
+    left: -46rem;
+    z-index: 1;
+  }
+}/*# sourceMappingURL=style.css.map */
